@@ -1,0 +1,19 @@
+#box{
+    height: 200px;
+    width: 200px;
+      border: solid 30px hsl(0, 0%, 96%);
+    border-top: solid 30px yellow;
+    border-radius: 50%;
+    animation: loader 2s linear infinite;
+}
+@keyframes loader {
+    0% {
+       transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(180deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
